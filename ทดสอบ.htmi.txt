@@ -1,0 +1,9 @@
+<html>
+ <head>
+   <title>การสร้างสื่อเว็ปไซต์</title>
+ </head>
+ <body  text="#000080">
+</body bgcolor="#FFFF66">
+  นางสาว ศิริวรรณ มงคลล้อม เลขที่24 ม.5/6
+  </body>
+</html>
